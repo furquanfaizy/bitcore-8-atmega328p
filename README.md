@@ -29,7 +29,7 @@ Custom 2-layer through-hole PCB built around a standalone **ATmega328P-PU** runn
 
 ## PCB Views & Schematic
 * **Angled 3D Render:** ![3D Tilted View](docs/3d-tilted.png)
-* **Side 3D Render:** ![3D Side View](docs/3d-side.png)
+* **Side 3D Render:** ![3D Side View](docs/3d-sideview.png)
 * **2D Routed Layout:** ![PCB Layout](docs/2d-view.png)
 * **Schematic Diagram:** [View Schematic PDF](docs/Schematic.pdf)
 
