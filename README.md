@@ -28,9 +28,10 @@ Custom 2-layer through-hole PCB built around a standalone **ATmega328P-PU** runn
 | `H1` | 4-pin `5 V` UART/power header | `5V`, `GND`, Pin `2` (`PD0/RXD`), Pin `3` (`PD1/TXD`) | Cross-wire `RXD` to adapter `TX` and `TXD` to `RX` |
 
 ## PCB Views & Schematic
-* **Angled 3D Render:** ![3D Isometric View](docs/3d-angle.png)
-* **2D Routed Layout:** ![PCB Layout](docs/pcb-layout.png)
-* **Schematic Diagram:** [View Schematic PDF](docs/schematic.pdf)
+* **Angled 3D Render:** ![3D Tilted View](docs/3d-tilted.png)
+* **Side 3D Render:** ![3D Side View](docs/3d-side.png)
+* **2D Routed Layout:** ![PCB Layout](docs/2d-view.png)
+* **Schematic Diagram:** [View Schematic PDF](docs/Schematic.pdf)
 
 ## Repository Structure
 * `docs/` — Exported schematic (`PDF`/`PNG`), 2D PCB layout, and 3D renders
